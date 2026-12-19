@@ -1,0 +1,11 @@
+*.cdslck*
+*.log
+*.log.*
+*.jou
+*.trn
+*.dsn
+psf/
+simulation/
+*.raw/
+.cadence/
+panic*.log

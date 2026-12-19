@@ -1,0 +1,1728 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--StateFileType saveLoadState-->
+<topLevel>
+    <SimpleProp Name="stateFileVersion" Value="@(#)$CDS: virtuoso version ICADVM20.1-64b 10/11/2023 09:26 (cpgbld01) $" Type="string" />
+    <SimpleProp Name="currentHistory" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0" Type="stringValue" />
+    <SimpleProp Name="currentContext" Value="__historyDirStr__/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+    <IndexedProp Name="resultsDirMappingList">
+        <SimpleProp Name="__resDirStr_0" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+    </IndexedProp>
+    <Object Class="wsGraphContainer">
+        <SimpleProp Name="layoutType" Value="Auto" Type="wsGraphLayoutType" />
+        <SimpleProp Name="title" Value="Window 22" Type="string" />
+        <SimpleProp Name="useGradient" Value="0" Type="string" />
+        <SimpleProp Name="background" Value="#000000" Type="string" />
+        <SimpleProp Name="allLinked" Value="0" Type="string" />
+        <SimpleProp Name="linkDepAxes" Value="1" Type="string" />
+        <SimpleProp Name="linkIndepAxes" Value="1" Type="string" />
+        <SimpleProp Name="useLinkAxesUnitFilter" Value="0" Type="string" />
+        <SimpleProp Name="linkAxesUnitFilterSet" Value="" Type="string" />
+        <SimpleProp Name="graphMinWidth" Value="250" Type="intVal" />
+        <SimpleProp Name="graphMinHeight" Value="250" Type="intVal" />
+        <IndexedProp Name="sceneLayoutState">
+            <ObjectProp>
+                <Object Class="wsGraphLayoutState">
+                    <SimpleProp Name="rowHeights" Value="533" Type="string" />
+                    <SimpleProp Name="columnWidths" Value="1261" Type="string" />
+                    <SimpleProp Name="cellPositions" Value="0:0:1:1" Type="string" />
+                    <SimpleProp Name="graphPositions" Value="1:0:0" Type="string" />
+                </Object>
+            </ObjectProp>
+        </IndexedProp>
+        <IndexedProp Name="graphList">
+            <ObjectProp>
+                <Object Class="wsRect2DGraph">
+                    <SimpleProp Name="allowEdgeCalcs" Value="1" Type="boolValue" />
+                    <SimpleProp Name="autoReloadExpressions" Value="0" Type="boolValue" />
+                    <SimpleProp Name="currentStripInsertionIndex" Value="3" Type="intValue" />
+                    <SimpleProp Name="displayIndex" Value="1" Type="intValue" />
+                    <SimpleProp Name="forceSquareAspect" Value="0" Type="boolValue" />
+                    <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                    <SimpleProp Name="graphBaseAndToplineReference" Value="0.00000000000, 5.00000000000" Type="baselineToplineValue" />
+                    <SimpleProp Name="graphFont" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                    <SimpleProp Name="graphLabel" Value="" Type="stringValue" />
+                    <SimpleProp Name="graphNotation" Value="Suffix" Type="outputFormValue" />
+                    <SimpleProp Name="graphPushEdgeInputs" Value="0" Type="boolValue" />
+                    <SimpleProp Name="graphSigDigitsMode" Value="Auto" Type="markerSigDigitsModeValue" />
+                    <SimpleProp Name="graphSignificantDigits" Value="4" Type="intValue" />
+                    <SimpleProp Name="graphThreshold" Value="10%-90%" Type="thresholdValue" />
+                    <SimpleProp Name="graphTitle" Value="Transient Analysis `tran&apos;: time = (0 s -&gt; 10 ns)" Type="stringValue" />
+                    <SimpleProp Name="legendLabel" Value="" Type="stringValue" />
+                    <SimpleProp Name="legendsOn" Value="1" Type="boolValue" />
+                    <SimpleProp Name="noDuplicates" Value="0" Type="boolValue" />
+                    <SimpleProp Name="reloadNeeded" Value="0" Type="boolValue" />
+                    <SimpleProp Name="saveFilePath" Value="" Type="stringValue" />
+                    <SimpleProp Name="saveNeeded" Value="0" Type="boolValue" />
+                    <SimpleProp Name="scaleId" Value="" Type="stringValue" />
+                    <SimpleProp Name="singleShotReloadState" Value="0" Type="boolValue" />
+                    <SimpleProp Name="type" Value="rectangular" Type="graphTypeValue" />
+                    <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.antiAlias" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.autoTagLayout" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.colorBank" Value="default" Type="stringValue" />
+                    <SimpleProp Name="viva.graph.colorByParameter" Value="" Type="stringValue" />
+                    <SimpleProp Name="viva.graph.defaultSubtitle" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.dimOldTraces" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.dimOnSelection" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.dimSameColor" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.displayDate" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.displayStaticMeasures" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.linestyleByParameter" Value="" Type="stringValue" />
+                    <SimpleProp Name="viva.graph.linked" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.majorgrids" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.minorgrids" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.reloadSingleStyle" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.selectByFamily" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.snapOn" Value="snapOff" Type="snapModeValue" />
+                    <SimpleProp Name="viva.graph.subTitle" Value="" Type="stringValue" />
+                    <SimpleProp Name="viva.graph.subTitleFont" Value="Default,8,-1,5,55,0,0,0,0,0" Type="fontValue" />
+                    <SimpleProp Name="viva.graph.symbolByParameter" Value="" Type="stringValue" />
+                    <SimpleProp Name="viva.graph.titleDisplayMode" Value="elideMiddle" Type="titleDisplayModeValue" />
+                    <SimpleProp Name="viva.graph.titleFont" Value="Default,10,-1,5,55,0,0,0,0,0" Type="fontValue" />
+                    <SimpleProp Name="viva.graph.traceMarkerOn" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.traceMarkerSigDigitsMode" Value="Auto" Type="markerSigDigitsModeValue" />
+                    <SimpleProp Name="viva.graph.traceMarkerSignificantDigits" Value="4" Type="intValue" />
+                    <SimpleProp Name="viva.graph.useAltLabelStyle" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.useCurrentContext" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.useDefaultTitle" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.useMultipleThreads" Value="always" Type="useMultipleThreadsModeValue" />
+                    <SimpleProp Name="viva.graph.useTimeStamps" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.graph.zoomToEndPointCount" Value="20" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.activeStripCue" Value="Vertical Bar" Type="stringValue" />
+                    <SimpleProp Name="viva.rectGraph.activeStripCueColor" Value="yellow" Type="stringValue" />
+                    <SimpleProp Name="viva.rectGraph.activeStripNumber" Value="1" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.analogTraceCount" Value="9" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.background" Value="#000000" Type="colorValue" />
+                    <SimpleProp Name="viva.rectGraph.digitalStripHeight" Value="32" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.digitalTraceCount" Value="0" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.enableEdgeMeasurement" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.rectGraph.expandParamGroups" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.rectGraph.eyeDiagramLegendPosition" Value="above" Type="legendPositionValue" />
+                    <SimpleProp Name="viva.rectGraph.foreground" Value="#ffffff" Type="colorValue" />
+                    <SimpleProp Name="viva.rectGraph.groupByParameter" Value="" Type="stringValue" />
+                    <SimpleProp Name="viva.rectGraph.legendPosition" Value="left" Type="legendPositionValue" />
+                    <SimpleProp Name="viva.rectGraph.maxDigitalStripHeight" Value="40" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.minDigitalStripHeight" Value="32" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.minStripHeight" Value="32" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.referenceLinesOn" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.rectGraph.showDeltaChildLabels" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.rectGraph.showEdgeBrowser" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.rectGraph.showZoomBar" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.rectGraph.stripByFamily" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.rectGraph.stripByParameter" Value="family" Type="stringValue" />
+                    <SimpleProp Name="viva.rectGraph.stripChartOn" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.rectGraph.stripHeight" Value="50" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.traceMarkerDisplay" Value="(%X, %Y)" Type="stringValue" />
+                    <SimpleProp Name="viva.rectGraph.useGradient" Value="0" Type="boolValue" />
+                    <SimpleProp Name="viva.traceLegend.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="stringValue" />
+                    <SimpleProp Name="viva.traceLegend.printSaveImageFont" Value="" Type="stringValue" />
+                    <SimpleProp Name="viva.traceLegend.showTraceTooltips" Value="1" Type="boolValue" />
+                    <SimpleProp Name="viva.traceLegend.showVisColumn" Value="1" Type="boolValue" />
+                    <SimpleProp Name="UserDesiredLegendWidth" Value="132" Type="intValue" />
+                    <IndexedProp Name="indepAxisList">
+                        <ObjectProp>
+                            <Object Class="wsIndepAxis">
+                                <SimpleProp Name="savedObjectId" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                <SimpleProp Name="baseUnit" Value="s" Type="stringValue" />
+                                <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                <SimpleProp Name="label" Value="time" Type="stringValue" />
+                                <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                <SimpleProp Name="majDivisions" Value="20" Type="intValue" />
+                                <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="maxScale" Value="1e-08" Type="doubleValue" />
+                                <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                <SimpleProp Name="minScale" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="modifier" Value="" Type="modifierValue" />
+                                <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.axis.significantDigits" Value="3" Type="intValue" />
+                                <SimpleProp Name="viva.indepAxis.flexible" Value="0" Type="boolValue" />
+                                <SimpleProp Name="viva.indepAxis.forceOrigin" Value="0" Type="boolValue" />
+                                <SimpleProp Name="viva.indepAxis.labelAngle" Value="0" Type="intValue" />
+                                <SimpleProp Name="viva.indepAxis.logScale" Value="0" Type="boolValue" />
+                                <SimpleProp Name="viva.indepAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                <SimpleProp Name="viva.indepAxis.sameName" Value="0" Type="boolValue" />
+                                <SimpleProp Name="viva.indepAxis.showUnits" Value="1" Type="boolValue" />
+                                <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                            </Object>
+                        </ObjectProp>
+                    </IndexedProp>
+                    <IndexedProp Name="stripContainerList">
+                        <ObjectProp>
+                            <Object Class="wsStripContainer">
+                                <SimpleProp Name="savedObjectId" Value="stripContainer[22.22.283]" Type="stringValue" />
+                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
+                                <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
+                                <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
+                                <SimpleProp Name="stripNumber" Value="7" Type="intValue" />
+                                <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.100000000000000" Type="double" />
+                                <SimpleProp Name="zoom_width" Value="1.00000000000000E-08" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="1.20000000000000" Type="double" />
+                                <SimpleProp Name="isZoomed" Value="false" Type="bool" />
+                                <IndexedProp Name="depAxisList">
+                                    <ObjectProp>
+                                        <Object Class="wsDepAxis">
+                                            <SimpleProp Name="savedObjectId" Value="depAxis[22.22.273]" Type="stringValue" />
+                                            <SimpleProp Name="axisNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="baseUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="label" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
+                                            <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.1" Type="doubleValue" />
+                                            <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                            <SimpleProp Name="minScale" Value="-0.1" Type="doubleValue" />
+                                            <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                            <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                            <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                            <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                            <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.significantDigits" Value="2" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.flexible" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.forceOrigin" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.labelAngle" Value="0" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.logScale" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                            <SimpleProp Name="viva.depAxis.showUnits" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="traceList">
+                                    <ObjectProp>
+                                        <Object Class="wsRectTrace">
+                                            <SimpleProp Name="savedObjectId" Value="rectTrace[22.22.1307]" Type="stringValue" />
+                                            <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
+                                            <SimpleProp Name="barBase" Value="-2e+37" Type="doubleValue" />
+                                            <SimpleProp Name="barShift" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="barWidth" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="dataDir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+                                            <SimpleProp Name="depAxis" Value="depAxis[22.22.273]" Type="stringValue" />
+                                            <SimpleProp Name="edgeIndex" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="expression" Value='VT(&quot;/clk&quot;)' Type="stringValue" />
+                                            <SimpleProp Name="foreground" Value="#0000ff" Type="colorValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="groupIds" Value="" Type="stringValue" />
+                                            <SimpleProp Name="indepAxis" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                            <SimpleProp Name="label" Value="/clk" Type="stringValue" />
+                                            <SimpleProp Name="legendLabel" Value="/clk" Type="stringValue" />
+                                            <SimpleProp Name="prevEdgeCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="scalar" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="specMarkerId" Value="" Type="stringValue" />
+                                            <SimpleProp Name="stripNumber" Value="7" Type="intValue" />
+                                            <SimpleProp Name="symbolCount" Value="20" Type="intValue" />
+                                            <SimpleProp Name="symbolCountAll" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="testDepScreenLimits" Value="NONE" Type="stringValue" />
+                                            <SimpleProp Name="traceIndex" Value="27" Type="intValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
+                                            <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToALoVoltage" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToAUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.dToAXVoltage" Value="(vhi + vlo)/2" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.depModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.hiliteColor" Value="#00ff00" Type="colorValue" />
+                                            <SimpleProp Name="viva.trace.indepModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.lineStyle" Value="Solid" Type="painterLineStyleValue" />
+                                            <SimpleProp Name="viva.trace.lineThickness" Value="Fine" Type="painterLineWidthValue" />
+                                            <SimpleProp Name="viva.trace.symbolStyle" Value="Plus" Type="traceSymbolStyleValue" />
+                                            <SimpleProp Name="viva.trace.symbolsOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.threshold" Value="20%-80%" Type="thresholdValue" />
+                                            <SimpleProp Name="viva.trace.toplineReference" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.type" Value="line" Type="traceTypeValue" />
+                                            <SimpleProp Name="viva.trace.useGlow" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="yOffset" Value="0" Type="doubleValue" />
+                                            <ObjectProp Name="valueToken">
+                                                <Object Class="wsExpressionToken">
+                                                    <SimpleProp Name="_consumerId" Value="0" Type="int" />
+                                                    <SimpleProp Name="_yMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_xMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_name" Value="expression" Type="string" />
+                                                    <SimpleProp Name="_alias" Value="/clk" Type="string" />
+                                                    <SimpleProp Name="_expression" Value='VT(&quot;/clk&quot;)' Type="string" />
+                                                    <SimpleProp Name="_isScaled" Value="false" Type="bool" />
+                                                    <SimpleProp Name="_leafDataPath" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                    <SimpleProp Name="_leafSignalName" Value="clk" Type="string" />
+                                                    <SimpleProp Name="_leafSignalTypeName" Value="V" Type="string" />
+                                                    <SimpleProp Name="_leafDataSetName" Value="tran-tran" Type="string" />
+                                                    <SimpleProp Name="_leafAnalysisTypeName" Value="tran" Type="string" />
+                                                    <ObjectProp Name="_cxt">
+                                                        <Object Class="srrContext">
+                                                            <SimpleProp Name="_resdir" Value="__resDirStr_0" Type="string" />
+                                                            <SimpleProp Name="_origresdir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                            <SimpleProp Name="_dataset" Value="tran-tran" Type="string" />
+                                                            <SimpleProp Name="_anaType" Value="UNKNOWN" Type="srrAnalysisType" />
+                                                        </Object>
+                                                    </ObjectProp>
+                                                </Object>
+                                            </ObjectProp>
+                                            <IndexedProp Name="MPTData">
+                                                <SimpleProp Name="#maeHistoryName" Value="ExplorerRun.0" Type="stringValue" />
+                                                <SimpleProp Name="#maeTestName" Value="EE577a_F25_SRAM_512_1" Type="stringValue" />
+                                                <SimpleProp Name="#maeDesignPoint" Value="1" Type="intValue" />
+                                                <SimpleProp Name="#maeCorner" Value="nom" Type="stringValue" />
+                                            </IndexedProp>
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsStripContainer">
+                                <SimpleProp Name="savedObjectId" Value="stripContainer[22.22.285]" Type="stringValue" />
+                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
+                                <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
+                                <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
+                                <SimpleProp Name="stripNumber" Value="9" Type="intValue" />
+                                <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.124281756398357" Type="double" />
+                                <SimpleProp Name="zoom_width" Value="1.00000000000000E-08" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="1.23379446469649" Type="double" />
+                                <SimpleProp Name="isZoomed" Value="false" Type="bool" />
+                                <IndexedProp Name="depAxisList">
+                                    <ObjectProp>
+                                        <Object Class="wsDepAxis">
+                                            <SimpleProp Name="savedObjectId" Value="depAxis[22.22.275]" Type="stringValue" />
+                                            <SimpleProp Name="axisNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="baseUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="label" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
+                                            <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.10951270829813" Type="doubleValue" />
+                                            <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                            <SimpleProp Name="minScale" Value="-0.124281756398357" Type="doubleValue" />
+                                            <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                            <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                            <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                            <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                            <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.significantDigits" Value="2" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.flexible" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.forceOrigin" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.labelAngle" Value="0" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.logScale" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                            <SimpleProp Name="viva.depAxis.showUnits" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="traceList">
+                                    <ObjectProp>
+                                        <Object Class="wsRectTrace">
+                                            <SimpleProp Name="savedObjectId" Value="rectTrace[22.22.1302]" Type="stringValue" />
+                                            <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
+                                            <SimpleProp Name="barBase" Value="-2e+37" Type="doubleValue" />
+                                            <SimpleProp Name="barShift" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="barWidth" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="dataDir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+                                            <SimpleProp Name="depAxis" Value="depAxis[22.22.275]" Type="stringValue" />
+                                            <SimpleProp Name="edgeIndex" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="expression" Value='VT(&quot;/net7&quot;)' Type="stringValue" />
+                                            <SimpleProp Name="foreground" Value="#00cc66" Type="colorValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="groupIds" Value="" Type="stringValue" />
+                                            <SimpleProp Name="indepAxis" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                            <SimpleProp Name="label" Value="/net7" Type="stringValue" />
+                                            <SimpleProp Name="legendLabel" Value="/net7" Type="stringValue" />
+                                            <SimpleProp Name="prevEdgeCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="scalar" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="specMarkerId" Value="" Type="stringValue" />
+                                            <SimpleProp Name="stripNumber" Value="9" Type="intValue" />
+                                            <SimpleProp Name="symbolCount" Value="20" Type="intValue" />
+                                            <SimpleProp Name="symbolCountAll" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="testDepScreenLimits" Value="NONE" Type="stringValue" />
+                                            <SimpleProp Name="traceIndex" Value="22" Type="intValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
+                                            <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToALoVoltage" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToAUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.dToAXVoltage" Value="(vhi + vlo)/2" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.depModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.hiliteColor" Value="#00ff00" Type="colorValue" />
+                                            <SimpleProp Name="viva.trace.indepModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.lineStyle" Value="Solid" Type="painterLineStyleValue" />
+                                            <SimpleProp Name="viva.trace.lineThickness" Value="Fine" Type="painterLineWidthValue" />
+                                            <SimpleProp Name="viva.trace.symbolStyle" Value="Shiny Ball" Type="traceSymbolStyleValue" />
+                                            <SimpleProp Name="viva.trace.symbolsOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.threshold" Value="20%-80%" Type="thresholdValue" />
+                                            <SimpleProp Name="viva.trace.toplineReference" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.type" Value="line" Type="traceTypeValue" />
+                                            <SimpleProp Name="viva.trace.useGlow" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="yOffset" Value="0" Type="doubleValue" />
+                                            <ObjectProp Name="valueToken">
+                                                <Object Class="wsExpressionToken">
+                                                    <SimpleProp Name="_consumerId" Value="0" Type="int" />
+                                                    <SimpleProp Name="_yMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_xMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_name" Value="expression" Type="string" />
+                                                    <SimpleProp Name="_alias" Value="/net7" Type="string" />
+                                                    <SimpleProp Name="_expression" Value='VT(&quot;/net7&quot;)' Type="string" />
+                                                    <SimpleProp Name="_isScaled" Value="false" Type="bool" />
+                                                    <SimpleProp Name="_leafDataPath" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                    <SimpleProp Name="_leafSignalName" Value="net7" Type="string" />
+                                                    <SimpleProp Name="_leafSignalTypeName" Value="V" Type="string" />
+                                                    <SimpleProp Name="_leafDataSetName" Value="tran-tran" Type="string" />
+                                                    <SimpleProp Name="_leafAnalysisTypeName" Value="tran" Type="string" />
+                                                    <ObjectProp Name="_cxt">
+                                                        <Object Class="srrContext">
+                                                            <SimpleProp Name="_resdir" Value="__resDirStr_0" Type="string" />
+                                                            <SimpleProp Name="_origresdir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                            <SimpleProp Name="_dataset" Value="tran-tran" Type="string" />
+                                                            <SimpleProp Name="_anaType" Value="UNKNOWN" Type="srrAnalysisType" />
+                                                        </Object>
+                                                    </ObjectProp>
+                                                </Object>
+                                            </ObjectProp>
+                                            <IndexedProp Name="MPTData">
+                                                <SimpleProp Name="#maeHistoryName" Value="ExplorerRun.0" Type="stringValue" />
+                                                <SimpleProp Name="#maeTestName" Value="EE577a_F25_SRAM_512_1" Type="stringValue" />
+                                                <SimpleProp Name="#maeDesignPoint" Value="1" Type="intValue" />
+                                                <SimpleProp Name="#maeCorner" Value="nom" Type="stringValue" />
+                                            </IndexedProp>
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsStripContainer">
+                                <SimpleProp Name="savedObjectId" Value="stripContainer[22.22.286]" Type="stringValue" />
+                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
+                                <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
+                                <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
+                                <SimpleProp Name="stripNumber" Value="3" Type="intValue" />
+                                <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.100000002103738" Type="double" />
+                                <SimpleProp Name="zoom_width" Value="1.00000000000000E-08" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="1.20000001254652" Type="double" />
+                                <SimpleProp Name="isZoomed" Value="false" Type="bool" />
+                                <IndexedProp Name="depAxisList">
+                                    <ObjectProp>
+                                        <Object Class="wsDepAxis">
+                                            <SimpleProp Name="savedObjectId" Value="depAxis[22.22.276]" Type="stringValue" />
+                                            <SimpleProp Name="axisNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="baseUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="label" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
+                                            <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.10000001044278" Type="doubleValue" />
+                                            <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                            <SimpleProp Name="minScale" Value="-0.100000002103738" Type="doubleValue" />
+                                            <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                            <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                            <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                            <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                            <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.significantDigits" Value="2" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.flexible" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.forceOrigin" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.labelAngle" Value="0" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.logScale" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                            <SimpleProp Name="viva.depAxis.showUnits" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="traceList">
+                                    <ObjectProp>
+                                        <Object Class="wsRectTrace">
+                                            <SimpleProp Name="savedObjectId" Value="rectTrace[22.22.1308]" Type="stringValue" />
+                                            <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
+                                            <SimpleProp Name="barBase" Value="-2e+37" Type="doubleValue" />
+                                            <SimpleProp Name="barShift" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="barWidth" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="dataDir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+                                            <SimpleProp Name="depAxis" Value="depAxis[22.22.276]" Type="stringValue" />
+                                            <SimpleProp Name="edgeIndex" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="expression" Value='VT(&quot;/decoder_en&quot;)' Type="stringValue" />
+                                            <SimpleProp Name="foreground" Value="#00cc66" Type="colorValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="groupIds" Value="" Type="stringValue" />
+                                            <SimpleProp Name="indepAxis" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                            <SimpleProp Name="label" Value="/decoder_en" Type="stringValue" />
+                                            <SimpleProp Name="legendLabel" Value="/decoder_en" Type="stringValue" />
+                                            <SimpleProp Name="prevEdgeCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="scalar" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="specMarkerId" Value="" Type="stringValue" />
+                                            <SimpleProp Name="stripNumber" Value="3" Type="intValue" />
+                                            <SimpleProp Name="symbolCount" Value="20" Type="intValue" />
+                                            <SimpleProp Name="symbolCountAll" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="testDepScreenLimits" Value="NONE" Type="stringValue" />
+                                            <SimpleProp Name="traceIndex" Value="28" Type="intValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
+                                            <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToALoVoltage" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToAUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.dToAXVoltage" Value="(vhi + vlo)/2" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.depModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.hiliteColor" Value="#00ff00" Type="colorValue" />
+                                            <SimpleProp Name="viva.trace.indepModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.lineStyle" Value="Solid" Type="painterLineStyleValue" />
+                                            <SimpleProp Name="viva.trace.lineThickness" Value="Fine" Type="painterLineWidthValue" />
+                                            <SimpleProp Name="viva.trace.symbolStyle" Value="Dot" Type="traceSymbolStyleValue" />
+                                            <SimpleProp Name="viva.trace.symbolsOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.threshold" Value="20%-80%" Type="thresholdValue" />
+                                            <SimpleProp Name="viva.trace.toplineReference" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.type" Value="line" Type="traceTypeValue" />
+                                            <SimpleProp Name="viva.trace.useGlow" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="yOffset" Value="0" Type="doubleValue" />
+                                            <ObjectProp Name="valueToken">
+                                                <Object Class="wsExpressionToken">
+                                                    <SimpleProp Name="_consumerId" Value="0" Type="int" />
+                                                    <SimpleProp Name="_yMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_xMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_name" Value="expression" Type="string" />
+                                                    <SimpleProp Name="_alias" Value="/decoder_en" Type="string" />
+                                                    <SimpleProp Name="_expression" Value='VT(&quot;/decoder_en&quot;)' Type="string" />
+                                                    <SimpleProp Name="_isScaled" Value="false" Type="bool" />
+                                                    <SimpleProp Name="_leafDataPath" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                    <SimpleProp Name="_leafSignalName" Value="decoder_en" Type="string" />
+                                                    <SimpleProp Name="_leafSignalTypeName" Value="V" Type="string" />
+                                                    <SimpleProp Name="_leafDataSetName" Value="tran-tran" Type="string" />
+                                                    <SimpleProp Name="_leafAnalysisTypeName" Value="tran" Type="string" />
+                                                    <ObjectProp Name="_cxt">
+                                                        <Object Class="srrContext">
+                                                            <SimpleProp Name="_resdir" Value="__resDirStr_0" Type="string" />
+                                                            <SimpleProp Name="_origresdir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                            <SimpleProp Name="_dataset" Value="tran-tran" Type="string" />
+                                                            <SimpleProp Name="_anaType" Value="UNKNOWN" Type="srrAnalysisType" />
+                                                        </Object>
+                                                    </ObjectProp>
+                                                </Object>
+                                            </ObjectProp>
+                                            <IndexedProp Name="MPTData">
+                                                <SimpleProp Name="#maeHistoryName" Value="ExplorerRun.0" Type="stringValue" />
+                                                <SimpleProp Name="#maeTestName" Value="EE577a_F25_SRAM_512_1" Type="stringValue" />
+                                                <SimpleProp Name="#maeDesignPoint" Value="1" Type="intValue" />
+                                                <SimpleProp Name="#maeCorner" Value="nom" Type="stringValue" />
+                                            </IndexedProp>
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsStripContainer">
+                                <SimpleProp Name="savedObjectId" Value="stripContainer[22.22.276]" Type="stringValue" />
+                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
+                                <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
+                                <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
+                                <SimpleProp Name="stripNumber" Value="1" Type="intValue" />
+                                <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.100002920443485" Type="double" />
+                                <SimpleProp Name="zoom_width" Value="1.00000000000000E-08" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="1.20000376373344" Type="double" />
+                                <SimpleProp Name="isZoomed" Value="false" Type="bool" />
+                                <IndexedProp Name="depAxisList">
+                                    <ObjectProp>
+                                        <Object Class="wsDepAxis">
+                                            <SimpleProp Name="savedObjectId" Value="depAxis[22.22.266]" Type="stringValue" />
+                                            <SimpleProp Name="axisNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="baseUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="label" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
+                                            <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.10000084328995" Type="doubleValue" />
+                                            <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                            <SimpleProp Name="minScale" Value="-0.100002920443485" Type="doubleValue" />
+                                            <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                            <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                            <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                            <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                            <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.significantDigits" Value="2" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.flexible" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.forceOrigin" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.labelAngle" Value="0" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.logScale" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                            <SimpleProp Name="viva.depAxis.showUnits" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="traceList">
+                                    <ObjectProp>
+                                        <Object Class="wsRectTrace">
+                                            <SimpleProp Name="savedObjectId" Value="rectTrace[22.22.1306]" Type="stringValue" />
+                                            <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
+                                            <SimpleProp Name="barBase" Value="-2e+37" Type="doubleValue" />
+                                            <SimpleProp Name="barShift" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="barWidth" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="dataDir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+                                            <SimpleProp Name="depAxis" Value="depAxis[22.22.266]" Type="stringValue" />
+                                            <SimpleProp Name="edgeIndex" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="expression" Value='VT(&quot;/precharge_en&quot;)' Type="stringValue" />
+                                            <SimpleProp Name="foreground" Value="#ff00ff" Type="colorValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="groupIds" Value="" Type="stringValue" />
+                                            <SimpleProp Name="indepAxis" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                            <SimpleProp Name="label" Value="/precharge_en" Type="stringValue" />
+                                            <SimpleProp Name="legendLabel" Value="/precharge_en" Type="stringValue" />
+                                            <SimpleProp Name="prevEdgeCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="scalar" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="specMarkerId" Value="" Type="stringValue" />
+                                            <SimpleProp Name="stripNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="symbolCount" Value="20" Type="intValue" />
+                                            <SimpleProp Name="symbolCountAll" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="testDepScreenLimits" Value="NONE" Type="stringValue" />
+                                            <SimpleProp Name="traceIndex" Value="26" Type="intValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
+                                            <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToALoVoltage" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToAUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.dToAXVoltage" Value="(vhi + vlo)/2" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.depModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.hiliteColor" Value="#00ff00" Type="colorValue" />
+                                            <SimpleProp Name="viva.trace.indepModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.lineStyle" Value="Solid" Type="painterLineStyleValue" />
+                                            <SimpleProp Name="viva.trace.lineThickness" Value="Fine" Type="painterLineWidthValue" />
+                                            <SimpleProp Name="viva.trace.symbolStyle" Value="UpArrow" Type="traceSymbolStyleValue" />
+                                            <SimpleProp Name="viva.trace.symbolsOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.threshold" Value="20%-80%" Type="thresholdValue" />
+                                            <SimpleProp Name="viva.trace.toplineReference" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.type" Value="line" Type="traceTypeValue" />
+                                            <SimpleProp Name="viva.trace.useGlow" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="yOffset" Value="0" Type="doubleValue" />
+                                            <ObjectProp Name="valueToken">
+                                                <Object Class="wsExpressionToken">
+                                                    <SimpleProp Name="_consumerId" Value="0" Type="int" />
+                                                    <SimpleProp Name="_yMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_xMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_name" Value="expression" Type="string" />
+                                                    <SimpleProp Name="_alias" Value="/precharge_en" Type="string" />
+                                                    <SimpleProp Name="_expression" Value='VT(&quot;/precharge_en&quot;)' Type="string" />
+                                                    <SimpleProp Name="_isScaled" Value="false" Type="bool" />
+                                                    <SimpleProp Name="_leafDataPath" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                    <SimpleProp Name="_leafSignalName" Value="precharge_en" Type="string" />
+                                                    <SimpleProp Name="_leafSignalTypeName" Value="V" Type="string" />
+                                                    <SimpleProp Name="_leafDataSetName" Value="tran-tran" Type="string" />
+                                                    <SimpleProp Name="_leafAnalysisTypeName" Value="tran" Type="string" />
+                                                    <ObjectProp Name="_cxt">
+                                                        <Object Class="srrContext">
+                                                            <SimpleProp Name="_resdir" Value="__resDirStr_0" Type="string" />
+                                                            <SimpleProp Name="_origresdir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                            <SimpleProp Name="_dataset" Value="tran-tran" Type="string" />
+                                                            <SimpleProp Name="_anaType" Value="UNKNOWN" Type="srrAnalysisType" />
+                                                        </Object>
+                                                    </ObjectProp>
+                                                </Object>
+                                            </ObjectProp>
+                                            <IndexedProp Name="MPTData">
+                                                <SimpleProp Name="#maeHistoryName" Value="ExplorerRun.0" Type="stringValue" />
+                                                <SimpleProp Name="#maeTestName" Value="EE577a_F25_SRAM_512_1" Type="stringValue" />
+                                                <SimpleProp Name="#maeDesignPoint" Value="1" Type="intValue" />
+                                                <SimpleProp Name="#maeCorner" Value="nom" Type="stringValue" />
+                                            </IndexedProp>
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsStripContainer">
+                                <SimpleProp Name="savedObjectId" Value="stripContainer[22.22.284]" Type="stringValue" />
+                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
+                                <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
+                                <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
+                                <SimpleProp Name="stripNumber" Value="8" Type="intValue" />
+                                <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="0.311134222341662" Type="double" />
+                                <SimpleProp Name="zoom_width" Value="1.00000000000000E-08" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="0.830035634646398" Type="double" />
+                                <SimpleProp Name="isZoomed" Value="false" Type="bool" />
+                                <IndexedProp Name="depAxisList">
+                                    <ObjectProp>
+                                        <Object Class="wsDepAxis">
+                                            <SimpleProp Name="savedObjectId" Value="depAxis[22.22.274]" Type="stringValue" />
+                                            <SimpleProp Name="axisNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="baseUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="label" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
+                                            <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.14116985698806" Type="doubleValue" />
+                                            <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                            <SimpleProp Name="minScale" Value="0.311134222341662" Type="doubleValue" />
+                                            <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                            <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                            <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                            <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                            <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.significantDigits" Value="3" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.flexible" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.forceOrigin" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.labelAngle" Value="0" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.logScale" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                            <SimpleProp Name="viva.depAxis.showUnits" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="traceList">
+                                    <ObjectProp>
+                                        <Object Class="wsRectTrace">
+                                            <SimpleProp Name="savedObjectId" Value="rectTrace[22.22.1300]" Type="stringValue" />
+                                            <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
+                                            <SimpleProp Name="barBase" Value="-2e+37" Type="doubleValue" />
+                                            <SimpleProp Name="barShift" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="barWidth" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="dataDir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+                                            <SimpleProp Name="depAxis" Value="depAxis[22.22.274]" Type="stringValue" />
+                                            <SimpleProp Name="edgeIndex" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="expression" Value='VT(&quot;/BL&quot;)' Type="stringValue" />
+                                            <SimpleProp Name="foreground" Value="#0000ff" Type="colorValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="groupIds" Value="" Type="stringValue" />
+                                            <SimpleProp Name="indepAxis" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                            <SimpleProp Name="label" Value="/BL" Type="stringValue" />
+                                            <SimpleProp Name="legendLabel" Value="/BL" Type="stringValue" />
+                                            <SimpleProp Name="prevEdgeCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="scalar" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="specMarkerId" Value="" Type="stringValue" />
+                                            <SimpleProp Name="stripNumber" Value="8" Type="intValue" />
+                                            <SimpleProp Name="symbolCount" Value="20" Type="intValue" />
+                                            <SimpleProp Name="symbolCountAll" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="testDepScreenLimits" Value="NONE" Type="stringValue" />
+                                            <SimpleProp Name="traceIndex" Value="20" Type="intValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
+                                            <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToALoVoltage" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToAUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.dToAXVoltage" Value="(vhi + vlo)/2" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.depModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.hiliteColor" Value="#00ff00" Type="colorValue" />
+                                            <SimpleProp Name="viva.trace.indepModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.lineStyle" Value="Solid" Type="painterLineStyleValue" />
+                                            <SimpleProp Name="viva.trace.lineThickness" Value="Fine" Type="painterLineWidthValue" />
+                                            <SimpleProp Name="viva.trace.symbolStyle" Value="Dot" Type="traceSymbolStyleValue" />
+                                            <SimpleProp Name="viva.trace.symbolsOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.threshold" Value="20%-80%" Type="thresholdValue" />
+                                            <SimpleProp Name="viva.trace.toplineReference" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.type" Value="line" Type="traceTypeValue" />
+                                            <SimpleProp Name="viva.trace.useGlow" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="yOffset" Value="0" Type="doubleValue" />
+                                            <ObjectProp Name="valueToken">
+                                                <Object Class="wsExpressionToken">
+                                                    <SimpleProp Name="_consumerId" Value="0" Type="int" />
+                                                    <SimpleProp Name="_yMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_xMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_name" Value="expression" Type="string" />
+                                                    <SimpleProp Name="_alias" Value="/BL" Type="string" />
+                                                    <SimpleProp Name="_expression" Value='VT(&quot;/BL&quot;)' Type="string" />
+                                                    <SimpleProp Name="_isScaled" Value="false" Type="bool" />
+                                                    <SimpleProp Name="_leafDataPath" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                    <SimpleProp Name="_leafSignalName" Value="BL" Type="string" />
+                                                    <SimpleProp Name="_leafSignalTypeName" Value="V" Type="string" />
+                                                    <SimpleProp Name="_leafDataSetName" Value="tran-tran" Type="string" />
+                                                    <SimpleProp Name="_leafAnalysisTypeName" Value="tran" Type="string" />
+                                                    <ObjectProp Name="_cxt">
+                                                        <Object Class="srrContext">
+                                                            <SimpleProp Name="_resdir" Value="__resDirStr_0" Type="string" />
+                                                            <SimpleProp Name="_origresdir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                            <SimpleProp Name="_dataset" Value="tran-tran" Type="string" />
+                                                            <SimpleProp Name="_anaType" Value="UNKNOWN" Type="srrAnalysisType" />
+                                                        </Object>
+                                                    </ObjectProp>
+                                                </Object>
+                                            </ObjectProp>
+                                            <IndexedProp Name="MPTData">
+                                                <SimpleProp Name="#maeHistoryName" Value="ExplorerRun.0" Type="stringValue" />
+                                                <SimpleProp Name="#maeTestName" Value="EE577a_F25_SRAM_512_1" Type="stringValue" />
+                                                <SimpleProp Name="#maeDesignPoint" Value="1" Type="intValue" />
+                                                <SimpleProp Name="#maeCorner" Value="nom" Type="stringValue" />
+                                            </IndexedProp>
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsStripContainer">
+                                <SimpleProp Name="savedObjectId" Value="stripContainer[22.22.277]" Type="stringValue" />
+                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
+                                <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
+                                <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
+                                <SimpleProp Name="stripNumber" Value="2" Type="intValue" />
+                                <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="0.443422589861262" Type="double" />
+                                <SimpleProp Name="zoom_width" Value="1.00000000000000E-08" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="0.692727922021682" Type="double" />
+                                <SimpleProp Name="isZoomed" Value="false" Type="bool" />
+                                <IndexedProp Name="depAxisList">
+                                    <ObjectProp>
+                                        <Object Class="wsDepAxis">
+                                            <SimpleProp Name="savedObjectId" Value="depAxis[22.22.267]" Type="stringValue" />
+                                            <SimpleProp Name="axisNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="baseUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="label" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
+                                            <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.13615051188294" Type="doubleValue" />
+                                            <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                            <SimpleProp Name="minScale" Value="0.443422589861262" Type="doubleValue" />
+                                            <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                            <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                            <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                            <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                            <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.significantDigits" Value="3" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.flexible" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.forceOrigin" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.labelAngle" Value="0" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.logScale" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                            <SimpleProp Name="viva.depAxis.showUnits" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="traceList">
+                                    <ObjectProp>
+                                        <Object Class="wsRectTrace">
+                                            <SimpleProp Name="savedObjectId" Value="rectTrace[22.22.1301]" Type="stringValue" />
+                                            <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
+                                            <SimpleProp Name="barBase" Value="-2e+37" Type="doubleValue" />
+                                            <SimpleProp Name="barShift" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="barWidth" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="dataDir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+                                            <SimpleProp Name="depAxis" Value="depAxis[22.22.267]" Type="stringValue" />
+                                            <SimpleProp Name="edgeIndex" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="expression" Value='VT(&quot;/BLb&quot;)' Type="stringValue" />
+                                            <SimpleProp Name="foreground" Value="#d9e6ff" Type="colorValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="groupIds" Value="" Type="stringValue" />
+                                            <SimpleProp Name="indepAxis" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                            <SimpleProp Name="label" Value="/BLb" Type="stringValue" />
+                                            <SimpleProp Name="legendLabel" Value="/BLb" Type="stringValue" />
+                                            <SimpleProp Name="prevEdgeCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="scalar" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="specMarkerId" Value="" Type="stringValue" />
+                                            <SimpleProp Name="stripNumber" Value="2" Type="intValue" />
+                                            <SimpleProp Name="symbolCount" Value="20" Type="intValue" />
+                                            <SimpleProp Name="symbolCountAll" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="testDepScreenLimits" Value="NONE" Type="stringValue" />
+                                            <SimpleProp Name="traceIndex" Value="21" Type="intValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
+                                            <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToALoVoltage" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToAUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.dToAXVoltage" Value="(vhi + vlo)/2" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.depModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.hiliteColor" Value="#00ff00" Type="colorValue" />
+                                            <SimpleProp Name="viva.trace.indepModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.lineStyle" Value="Solid" Type="painterLineStyleValue" />
+                                            <SimpleProp Name="viva.trace.lineThickness" Value="Fine" Type="painterLineWidthValue" />
+                                            <SimpleProp Name="viva.trace.symbolStyle" Value="UpArrow" Type="traceSymbolStyleValue" />
+                                            <SimpleProp Name="viva.trace.symbolsOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.threshold" Value="20%-80%" Type="thresholdValue" />
+                                            <SimpleProp Name="viva.trace.toplineReference" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.type" Value="line" Type="traceTypeValue" />
+                                            <SimpleProp Name="viva.trace.useGlow" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="yOffset" Value="0" Type="doubleValue" />
+                                            <ObjectProp Name="valueToken">
+                                                <Object Class="wsExpressionToken">
+                                                    <SimpleProp Name="_consumerId" Value="0" Type="int" />
+                                                    <SimpleProp Name="_yMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_xMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_name" Value="expression" Type="string" />
+                                                    <SimpleProp Name="_alias" Value="/BLb" Type="string" />
+                                                    <SimpleProp Name="_expression" Value='VT(&quot;/BLb&quot;)' Type="string" />
+                                                    <SimpleProp Name="_isScaled" Value="false" Type="bool" />
+                                                    <SimpleProp Name="_leafDataPath" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                    <SimpleProp Name="_leafSignalName" Value="BLb" Type="string" />
+                                                    <SimpleProp Name="_leafSignalTypeName" Value="V" Type="string" />
+                                                    <SimpleProp Name="_leafDataSetName" Value="tran-tran" Type="string" />
+                                                    <SimpleProp Name="_leafAnalysisTypeName" Value="tran" Type="string" />
+                                                    <ObjectProp Name="_cxt">
+                                                        <Object Class="srrContext">
+                                                            <SimpleProp Name="_resdir" Value="__resDirStr_0" Type="string" />
+                                                            <SimpleProp Name="_origresdir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                            <SimpleProp Name="_dataset" Value="tran-tran" Type="string" />
+                                                            <SimpleProp Name="_anaType" Value="UNKNOWN" Type="srrAnalysisType" />
+                                                        </Object>
+                                                    </ObjectProp>
+                                                </Object>
+                                            </ObjectProp>
+                                            <IndexedProp Name="MPTData">
+                                                <SimpleProp Name="#maeHistoryName" Value="ExplorerRun.0" Type="stringValue" />
+                                                <SimpleProp Name="#maeTestName" Value="EE577a_F25_SRAM_512_1" Type="stringValue" />
+                                                <SimpleProp Name="#maeDesignPoint" Value="1" Type="intValue" />
+                                                <SimpleProp Name="#maeCorner" Value="nom" Type="stringValue" />
+                                            </IndexedProp>
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsStripContainer">
+                                <SimpleProp Name="savedObjectId" Value="stripContainer[22.22.279]" Type="stringValue" />
+                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
+                                <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
+                                <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
+                                <SimpleProp Name="stripNumber" Value="4" Type="intValue" />
+                                <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.100000361221236" Type="double" />
+                                <SimpleProp Name="zoom_width" Value="1.00000000000000E-08" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="1.20000087502143" Type="double" />
+                                <SimpleProp Name="isZoomed" Value="false" Type="bool" />
+                                <IndexedProp Name="depAxisList">
+                                    <ObjectProp>
+                                        <Object Class="wsDepAxis">
+                                            <SimpleProp Name="savedObjectId" Value="depAxis[22.22.269]" Type="stringValue" />
+                                            <SimpleProp Name="axisNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="baseUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="label" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
+                                            <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.10000051380019" Type="doubleValue" />
+                                            <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                            <SimpleProp Name="minScale" Value="-0.100000361221236" Type="doubleValue" />
+                                            <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                            <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                            <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                            <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                            <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.significantDigits" Value="2" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.flexible" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.forceOrigin" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.labelAngle" Value="0" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.logScale" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                            <SimpleProp Name="viva.depAxis.showUnits" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="traceList">
+                                    <ObjectProp>
+                                        <Object Class="wsRectTrace">
+                                            <SimpleProp Name="savedObjectId" Value="rectTrace[22.22.1303]" Type="stringValue" />
+                                            <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
+                                            <SimpleProp Name="barBase" Value="-2e+37" Type="doubleValue" />
+                                            <SimpleProp Name="barShift" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="barWidth" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="dataDir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+                                            <SimpleProp Name="depAxis" Value="depAxis[22.22.269]" Type="stringValue" />
+                                            <SimpleProp Name="edgeIndex" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="expression" Value='VT(&quot;/precharge_en_SA&quot;)' Type="stringValue" />
+                                            <SimpleProp Name="foreground" Value="#ff8000" Type="colorValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="groupIds" Value="" Type="stringValue" />
+                                            <SimpleProp Name="indepAxis" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                            <SimpleProp Name="label" Value="/precharge_en_SA" Type="stringValue" />
+                                            <SimpleProp Name="legendLabel" Value="/precharge_en_SA" Type="stringValue" />
+                                            <SimpleProp Name="prevEdgeCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="scalar" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="specMarkerId" Value="" Type="stringValue" />
+                                            <SimpleProp Name="stripNumber" Value="4" Type="intValue" />
+                                            <SimpleProp Name="symbolCount" Value="20" Type="intValue" />
+                                            <SimpleProp Name="symbolCountAll" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="testDepScreenLimits" Value="NONE" Type="stringValue" />
+                                            <SimpleProp Name="traceIndex" Value="23" Type="intValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
+                                            <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToALoVoltage" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToAUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.dToAXVoltage" Value="(vhi + vlo)/2" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.depModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.hiliteColor" Value="#00ff00" Type="colorValue" />
+                                            <SimpleProp Name="viva.trace.indepModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.lineStyle" Value="Solid" Type="painterLineStyleValue" />
+                                            <SimpleProp Name="viva.trace.lineThickness" Value="Fine" Type="painterLineWidthValue" />
+                                            <SimpleProp Name="viva.trace.symbolStyle" Value="Circle" Type="traceSymbolStyleValue" />
+                                            <SimpleProp Name="viva.trace.symbolsOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.threshold" Value="20%-80%" Type="thresholdValue" />
+                                            <SimpleProp Name="viva.trace.toplineReference" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.type" Value="line" Type="traceTypeValue" />
+                                            <SimpleProp Name="viva.trace.useGlow" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="yOffset" Value="0" Type="doubleValue" />
+                                            <ObjectProp Name="valueToken">
+                                                <Object Class="wsExpressionToken">
+                                                    <SimpleProp Name="_consumerId" Value="0" Type="int" />
+                                                    <SimpleProp Name="_yMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_xMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_name" Value="expression" Type="string" />
+                                                    <SimpleProp Name="_alias" Value="/precharge_en_SA" Type="string" />
+                                                    <SimpleProp Name="_expression" Value='VT(&quot;/precharge_en_SA&quot;)' Type="string" />
+                                                    <SimpleProp Name="_isScaled" Value="false" Type="bool" />
+                                                    <SimpleProp Name="_leafDataPath" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                    <SimpleProp Name="_leafSignalName" Value="precharge_en_SA" Type="string" />
+                                                    <SimpleProp Name="_leafSignalTypeName" Value="V" Type="string" />
+                                                    <SimpleProp Name="_leafDataSetName" Value="tran-tran" Type="string" />
+                                                    <SimpleProp Name="_leafAnalysisTypeName" Value="tran" Type="string" />
+                                                    <ObjectProp Name="_cxt">
+                                                        <Object Class="srrContext">
+                                                            <SimpleProp Name="_resdir" Value="__resDirStr_0" Type="string" />
+                                                            <SimpleProp Name="_origresdir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                            <SimpleProp Name="_dataset" Value="tran-tran" Type="string" />
+                                                            <SimpleProp Name="_anaType" Value="UNKNOWN" Type="srrAnalysisType" />
+                                                        </Object>
+                                                    </ObjectProp>
+                                                </Object>
+                                            </ObjectProp>
+                                            <IndexedProp Name="MPTData">
+                                                <SimpleProp Name="#maeHistoryName" Value="ExplorerRun.0" Type="stringValue" />
+                                                <SimpleProp Name="#maeTestName" Value="EE577a_F25_SRAM_512_1" Type="stringValue" />
+                                                <SimpleProp Name="#maeDesignPoint" Value="1" Type="intValue" />
+                                                <SimpleProp Name="#maeCorner" Value="nom" Type="stringValue" />
+                                            </IndexedProp>
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsStripContainer">
+                                <SimpleProp Name="savedObjectId" Value="stripContainer[22.22.280]" Type="stringValue" />
+                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
+                                <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
+                                <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
+                                <SimpleProp Name="stripNumber" Value="5" Type="intValue" />
+                                <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.100000020939238" Type="double" />
+                                <SimpleProp Name="zoom_width" Value="1.00000000000000E-08" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="1.20000005514063" Type="double" />
+                                <SimpleProp Name="isZoomed" Value="false" Type="bool" />
+                                <IndexedProp Name="depAxisList">
+                                    <ObjectProp>
+                                        <Object Class="wsDepAxis">
+                                            <SimpleProp Name="savedObjectId" Value="depAxis[22.22.270]" Type="stringValue" />
+                                            <SimpleProp Name="axisNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="baseUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="label" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
+                                            <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.10000003420139" Type="doubleValue" />
+                                            <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                            <SimpleProp Name="minScale" Value="-0.100000020939238" Type="doubleValue" />
+                                            <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                            <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                            <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                            <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                            <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.significantDigits" Value="2" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.flexible" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.forceOrigin" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.labelAngle" Value="0" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.logScale" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                            <SimpleProp Name="viva.depAxis.showUnits" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="traceList">
+                                    <ObjectProp>
+                                        <Object Class="wsRectTrace">
+                                            <SimpleProp Name="savedObjectId" Value="rectTrace[22.22.1304]" Type="stringValue" />
+                                            <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
+                                            <SimpleProp Name="barBase" Value="-2e+37" Type="doubleValue" />
+                                            <SimpleProp Name="barShift" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="barWidth" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="dataDir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+                                            <SimpleProp Name="depAxis" Value="depAxis[22.22.270]" Type="stringValue" />
+                                            <SimpleProp Name="edgeIndex" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="expression" Value='VT(&quot;/sense_en&quot;)' Type="stringValue" />
+                                            <SimpleProp Name="foreground" Value="#d9cc00" Type="colorValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="groupIds" Value="" Type="stringValue" />
+                                            <SimpleProp Name="indepAxis" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                            <SimpleProp Name="label" Value="/sense_en" Type="stringValue" />
+                                            <SimpleProp Name="legendLabel" Value="/sense_en" Type="stringValue" />
+                                            <SimpleProp Name="prevEdgeCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="scalar" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="specMarkerId" Value="" Type="stringValue" />
+                                            <SimpleProp Name="stripNumber" Value="5" Type="intValue" />
+                                            <SimpleProp Name="symbolCount" Value="20" Type="intValue" />
+                                            <SimpleProp Name="symbolCountAll" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="testDepScreenLimits" Value="NONE" Type="stringValue" />
+                                            <SimpleProp Name="traceIndex" Value="24" Type="intValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
+                                            <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToALoVoltage" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToAUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.dToAXVoltage" Value="(vhi + vlo)/2" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.depModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.hiliteColor" Value="#00ff00" Type="colorValue" />
+                                            <SimpleProp Name="viva.trace.indepModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.lineStyle" Value="Solid" Type="painterLineStyleValue" />
+                                            <SimpleProp Name="viva.trace.lineThickness" Value="Fine" Type="painterLineWidthValue" />
+                                            <SimpleProp Name="viva.trace.symbolStyle" Value="DotCircle" Type="traceSymbolStyleValue" />
+                                            <SimpleProp Name="viva.trace.symbolsOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.threshold" Value="20%-80%" Type="thresholdValue" />
+                                            <SimpleProp Name="viva.trace.toplineReference" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.type" Value="line" Type="traceTypeValue" />
+                                            <SimpleProp Name="viva.trace.useGlow" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="yOffset" Value="0" Type="doubleValue" />
+                                            <ObjectProp Name="valueToken">
+                                                <Object Class="wsExpressionToken">
+                                                    <SimpleProp Name="_consumerId" Value="0" Type="int" />
+                                                    <SimpleProp Name="_yMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_xMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_name" Value="expression" Type="string" />
+                                                    <SimpleProp Name="_alias" Value="/sense_en" Type="string" />
+                                                    <SimpleProp Name="_expression" Value='VT(&quot;/sense_en&quot;)' Type="string" />
+                                                    <SimpleProp Name="_isScaled" Value="false" Type="bool" />
+                                                    <SimpleProp Name="_leafDataPath" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                    <SimpleProp Name="_leafSignalName" Value="sense_en" Type="string" />
+                                                    <SimpleProp Name="_leafSignalTypeName" Value="V" Type="string" />
+                                                    <SimpleProp Name="_leafDataSetName" Value="tran-tran" Type="string" />
+                                                    <SimpleProp Name="_leafAnalysisTypeName" Value="tran" Type="string" />
+                                                    <ObjectProp Name="_cxt">
+                                                        <Object Class="srrContext">
+                                                            <SimpleProp Name="_resdir" Value="__resDirStr_0" Type="string" />
+                                                            <SimpleProp Name="_origresdir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                            <SimpleProp Name="_dataset" Value="tran-tran" Type="string" />
+                                                            <SimpleProp Name="_anaType" Value="UNKNOWN" Type="srrAnalysisType" />
+                                                        </Object>
+                                                    </ObjectProp>
+                                                </Object>
+                                            </ObjectProp>
+                                            <IndexedProp Name="MPTData">
+                                                <SimpleProp Name="#maeHistoryName" Value="ExplorerRun.0" Type="stringValue" />
+                                                <SimpleProp Name="#maeTestName" Value="EE577a_F25_SRAM_512_1" Type="stringValue" />
+                                                <SimpleProp Name="#maeDesignPoint" Value="1" Type="intValue" />
+                                                <SimpleProp Name="#maeCorner" Value="nom" Type="stringValue" />
+                                            </IndexedProp>
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsStripContainer">
+                                <SimpleProp Name="savedObjectId" Value="stripContainer[22.22.281]" Type="stringValue" />
+                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
+                                <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
+                                <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
+                                <SimpleProp Name="stripNumber" Value="6" Type="intValue" />
+                                <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.100000339989044" Type="double" />
+                                <SimpleProp Name="zoom_width" Value="1.00000000000000E-08" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="1.20000084156128" Type="double" />
+                                <SimpleProp Name="isZoomed" Value="false" Type="bool" />
+                                <IndexedProp Name="depAxisList">
+                                    <ObjectProp>
+                                        <Object Class="wsDepAxis">
+                                            <SimpleProp Name="savedObjectId" Value="depAxis[22.22.271]" Type="stringValue" />
+                                            <SimpleProp Name="axisNumber" Value="1" Type="intValue" />
+                                            <SimpleProp Name="baseUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="eyeInterval" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="label" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
+                                            <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.10000050157223" Type="doubleValue" />
+                                            <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
+                                            <SimpleProp Name="minScale" Value="-0.100000339989044" Type="doubleValue" />
+                                            <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
+                                            <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
+                                            <SimpleProp Name="sigDigsDef" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="sweepVarName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="useMajorDelta" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="versusModifier" Value="" Type="stringValue" />
+                                            <SimpleProp Name="versusName" Value="" Type="stringValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.autoAxisColor" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.background" Value="#000000" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                            <SimpleProp Name="viva.axis.foreground" Value="#ffffff" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridForeground" Value="#808080" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.majorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.majorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
+                                            <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.axis.significantDigits" Value="2" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.flexible" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.forceOrigin" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.labelAngle" Value="0" Type="intValue" />
+                                            <SimpleProp Name="viva.depAxis.logScale" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.depAxis.notation" Value="Suffix" Type="outputFormValue" />
+                                            <SimpleProp Name="viva.depAxis.showUnits" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="customLabel" Value="0" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="traceList">
+                                    <ObjectProp>
+                                        <Object Class="wsRectTrace">
+                                            <SimpleProp Name="savedObjectId" Value="rectTrace[22.22.1305]" Type="stringValue" />
+                                            <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
+                                            <SimpleProp Name="barBase" Value="-2e+37" Type="doubleValue" />
+                                            <SimpleProp Name="barShift" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="barWidth" Value="0.5" Type="doubleValue" />
+                                            <SimpleProp Name="dataDir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="stringValue" />
+                                            <SimpleProp Name="depAxis" Value="depAxis[22.22.271]" Type="stringValue" />
+                                            <SimpleProp Name="edgeIndex" Value="-1" Type="intValue" />
+                                            <SimpleProp Name="expression" Value='VT(&quot;/read_en&quot;)' Type="stringValue" />
+                                            <SimpleProp Name="foreground" Value="#9900e6" Type="colorValue" />
+                                            <SimpleProp Name="freeze" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="groupIds" Value="" Type="stringValue" />
+                                            <SimpleProp Name="indepAxis" Value="indepAxis[22.22.22]" Type="stringValue" />
+                                            <SimpleProp Name="label" Value="/read_en" Type="stringValue" />
+                                            <SimpleProp Name="legendLabel" Value="/read_en" Type="stringValue" />
+                                            <SimpleProp Name="prevEdgeCalculationStatus" Value="wsVaxUnknownEvaluationStatus" Type="vaxEvaluationStatusValue" />
+                                            <SimpleProp Name="scalar" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="specMarkerId" Value="" Type="stringValue" />
+                                            <SimpleProp Name="stripNumber" Value="6" Type="intValue" />
+                                            <SimpleProp Name="symbolCount" Value="20" Type="intValue" />
+                                            <SimpleProp Name="symbolCountAll" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="testDepScreenLimits" Value="NONE" Type="stringValue" />
+                                            <SimpleProp Name="traceIndex" Value="25" Type="intValue" />
+                                            <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.00000000000, 3.50000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
+                                            <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToALoVoltage" Value="0" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.dToAUnit" Value="V" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.dToAXVoltage" Value="(vhi + vlo)/2" Type="stringValue" />
+                                            <SimpleProp Name="viva.trace.depModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.hiliteColor" Value="#00ff00" Type="colorValue" />
+                                            <SimpleProp Name="viva.trace.indepModifier" Value="Magnitude" Type="modifierValue" />
+                                            <SimpleProp Name="viva.trace.lineStyle" Value="Solid" Type="painterLineStyleValue" />
+                                            <SimpleProp Name="viva.trace.lineThickness" Value="Fine" Type="painterLineWidthValue" />
+                                            <SimpleProp Name="viva.trace.symbolStyle" Value="X" Type="traceSymbolStyleValue" />
+                                            <SimpleProp Name="viva.trace.symbolsOn" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="viva.trace.threshold" Value="20%-80%" Type="thresholdValue" />
+                                            <SimpleProp Name="viva.trace.toplineReference" Value="5" Type="doubleValue" />
+                                            <SimpleProp Name="viva.trace.type" Value="line" Type="traceTypeValue" />
+                                            <SimpleProp Name="viva.trace.useGlow" Value="0" Type="boolValue" />
+                                            <SimpleProp Name="yOffset" Value="0" Type="doubleValue" />
+                                            <ObjectProp Name="valueToken">
+                                                <Object Class="wsExpressionToken">
+                                                    <SimpleProp Name="_consumerId" Value="0" Type="int" />
+                                                    <SimpleProp Name="_yMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_xMod" Value="Mag" Type="string" />
+                                                    <SimpleProp Name="_name" Value="expression" Type="string" />
+                                                    <SimpleProp Name="_alias" Value="/read_en" Type="string" />
+                                                    <SimpleProp Name="_expression" Value='VT(&quot;/read_en&quot;)' Type="string" />
+                                                    <SimpleProp Name="_isScaled" Value="false" Type="bool" />
+                                                    <SimpleProp Name="_leafDataPath" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                    <SimpleProp Name="_leafSignalName" Value="read_en" Type="string" />
+                                                    <SimpleProp Name="_leafSignalTypeName" Value="V" Type="string" />
+                                                    <SimpleProp Name="_leafDataSetName" Value="tran-tran" Type="string" />
+                                                    <SimpleProp Name="_leafAnalysisTypeName" Value="tran" Type="string" />
+                                                    <ObjectProp Name="_cxt">
+                                                        <Object Class="srrContext">
+                                                            <SimpleProp Name="_resdir" Value="__resDirStr_0" Type="string" />
+                                                            <SimpleProp Name="_origresdir" Value="/home/viterbi/09/arajakum/simulation/EE577a_F25/SRAM_512/maestro/results/maestro/ExplorerRun.0/1/EE577a_F25_SRAM_512_1/psf" Type="string" />
+                                                            <SimpleProp Name="_dataset" Value="tran-tran" Type="string" />
+                                                            <SimpleProp Name="_anaType" Value="UNKNOWN" Type="srrAnalysisType" />
+                                                        </Object>
+                                                    </ObjectProp>
+                                                </Object>
+                                            </ObjectProp>
+                                            <IndexedProp Name="MPTData">
+                                                <SimpleProp Name="#maeHistoryName" Value="ExplorerRun.0" Type="stringValue" />
+                                                <SimpleProp Name="#maeTestName" Value="EE577a_F25_SRAM_512_1" Type="stringValue" />
+                                                <SimpleProp Name="#maeDesignPoint" Value="1" Type="intValue" />
+                                                <SimpleProp Name="#maeCorner" Value="nom" Type="stringValue" />
+                                            </IndexedProp>
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                    </IndexedProp>
+                    <IndexedProp Name="refPointList">
+                        <ObjectProp>
+                            <Object Class="wsRefPointMarker">
+                                <SimpleProp Name="savedObjectId" Value="refPointMarker[22.22.10]" Type="stringValue" />
+                                <SimpleProp Name="depunit" Value="V" Type="stringValue" />
+                                <SimpleProp Name="expression" Value="" Type="stringValue" />
+                                <SimpleProp Name="indepunit" Value="s" Type="stringValue" />
+                                <SimpleProp Name="labelName" Value="M9" Type="stringValue" />
+                                <SimpleProp Name="markerGroupId" Value="" Type="stringValue" />
+                                <SimpleProp Name="markerPositionMode" Value="byXMode" Type="markerPositionModeValue" />
+                                <SimpleProp Name="sweepIndex" Value="-1" Type="intValue" />
+                                <SimpleProp Name="sweepValue" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="tableLabel" Value="%X %Y" Type="stringValue" />
+                                <SimpleProp Name="tooltip" Value="" Type="stringValue" />
+                                <SimpleProp Name="traceId" Value="rectTrace[22.22.1302]" Type="stringValue" />
+                                <SimpleProp Name="traceattached" Value="1" Type="boolValue" />
+                                <SimpleProp Name="type" Value="reference" Type="stringValue" />
+                                <SimpleProp Name="vaxMeasurementType" Value="vaxUnknownMeasurementType" Type="stringValue" />
+                                <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.marker.snapInterceptDataValue" Value="500.0mV" Type="stringValue" />
+                                <SimpleProp Name="viva.refPointMarker.circDefaultLabel" Value="%F (%Z)" Type="stringValue" />
+                                <SimpleProp Name="viva.refPointMarker.defaultLabel" Value="%X %Y" Type="stringValue" />
+                                <SimpleProp Name="viva.refPointMarker.drawCrossHairs" Value="Dynamic" Type="drawCrossHairModeValue" />
+                                <SimpleProp Name="viva.refPointMarker.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                <SimpleProp Name="viva.refPointMarker.foreground" Value="#00cc66" Type="colorValue" />
+                                <SimpleProp Name="viva.refPointMarker.notation" Value="Suffix" Type="outputFormValue" />
+                                <SimpleProp Name="viva.refPointMarker.showLabel" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.refPointMarker.sigDigitsMode" Value="Auto" Type="markerSigDigitsModeValue" />
+                                <SimpleProp Name="viva.refPointMarker.significantDigits" Value="4" Type="intValue" />
+                                <SimpleProp Name="viva.refPointMarker.snapPoint" Value="Specific Y Value" Type="markerSnapPointValue" />
+                                <SimpleProp Name="viva.refPointMarker.snapPointDataValue" Value="7.14272805801ns" Type="stringValue" />
+                                <SimpleProp Name="xlocation" Value="7.14272805800832e-09" Type="doubleValue" />
+                                <SimpleProp Name="ylocation" Value="0.5" Type="doubleValue" />
+                                <SimpleProp Name="dataPosition_x" Value="7.14272805801E-09" Type="doubleValue" />
+                                <SimpleProp Name="dataPosition_y" Value="0.500000000000" Type="doubleValue" />
+                                <SimpleProp Name="refPointKind" Value="MiscRefPointMarker" Type="stringValue" />
+                                <SimpleProp Name="labelOffset_x" Value="0.000" Type="doubleValue" />
+                                <SimpleProp Name="labelOffset_y" Value="0.000" Type="doubleValue" />
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsRefPointMarker">
+                                <SimpleProp Name="savedObjectId" Value="refPointMarker[22.22.11]" Type="stringValue" />
+                                <SimpleProp Name="depunit" Value="V" Type="stringValue" />
+                                <SimpleProp Name="expression" Value="" Type="stringValue" />
+                                <SimpleProp Name="indepunit" Value="s" Type="stringValue" />
+                                <SimpleProp Name="labelName" Value="A" Type="stringValue" />
+                                <SimpleProp Name="markerGroupId" Value="" Type="stringValue" />
+                                <SimpleProp Name="markerPositionMode" Value="byXMode" Type="markerPositionModeValue" />
+                                <SimpleProp Name="sweepIndex" Value="-1" Type="intValue" />
+                                <SimpleProp Name="sweepValue" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="tableLabel" Value="%X %Y" Type="stringValue" />
+                                <SimpleProp Name="tooltip" Value="" Type="stringValue" />
+                                <SimpleProp Name="traceId" Value="rectTrace[22.22.1300]" Type="stringValue" />
+                                <SimpleProp Name="traceattached" Value="1" Type="boolValue" />
+                                <SimpleProp Name="type" Value="reference" Type="stringValue" />
+                                <SimpleProp Name="vaxMeasurementType" Value="vaxUnknownMeasurementType" Type="stringValue" />
+                                <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.marker.snapInterceptDataValue" Value="999.539250592mV" Type="stringValue" />
+                                <SimpleProp Name="viva.refPointMarker.circDefaultLabel" Value="%F (%Z)" Type="stringValue" />
+                                <SimpleProp Name="viva.refPointMarker.defaultLabel" Value="%X %Y" Type="stringValue" />
+                                <SimpleProp Name="viva.refPointMarker.drawCrossHairs" Value="Dynamic" Type="drawCrossHairModeValue" />
+                                <SimpleProp Name="viva.refPointMarker.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                <SimpleProp Name="viva.refPointMarker.foreground" Value="#0000ff" Type="colorValue" />
+                                <SimpleProp Name="viva.refPointMarker.notation" Value="Suffix" Type="outputFormValue" />
+                                <SimpleProp Name="viva.refPointMarker.showLabel" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.refPointMarker.sigDigitsMode" Value="Auto" Type="markerSigDigitsModeValue" />
+                                <SimpleProp Name="viva.refPointMarker.significantDigits" Value="4" Type="intValue" />
+                                <SimpleProp Name="viva.refPointMarker.snapPoint" Value="Data Point" Type="markerSnapPointValue" />
+                                <SimpleProp Name="viva.refPointMarker.snapPointDataValue" Value="1.22562945309ns" Type="stringValue" />
+                                <SimpleProp Name="xlocation" Value="1.22562945308706e-09" Type="doubleValue" />
+                                <SimpleProp Name="ylocation" Value="0.999539250592421" Type="doubleValue" />
+                                <SimpleProp Name="dataPosition_x" Value="1.22562945309E-09" Type="doubleValue" />
+                                <SimpleProp Name="dataPosition_y" Value="0.999539250592" Type="doubleValue" />
+                                <SimpleProp Name="refPointKind" Value="ARefPointMarker" Type="stringValue" />
+                                <SimpleProp Name="labelOffset_x" Value="0.000" Type="doubleValue" />
+                                <SimpleProp Name="labelOffset_y" Value="0.000" Type="doubleValue" />
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsRefPointMarker">
+                                <SimpleProp Name="savedObjectId" Value="refPointMarker[22.22.12]" Type="stringValue" />
+                                <SimpleProp Name="depunit" Value="V" Type="stringValue" />
+                                <SimpleProp Name="expression" Value="" Type="stringValue" />
+                                <SimpleProp Name="indepunit" Value="s" Type="stringValue" />
+                                <SimpleProp Name="labelName" Value="M12" Type="stringValue" />
+                                <SimpleProp Name="markerGroupId" Value="" Type="stringValue" />
+                                <SimpleProp Name="markerPositionMode" Value="byXMode" Type="markerPositionModeValue" />
+                                <SimpleProp Name="sweepIndex" Value="-1" Type="intValue" />
+                                <SimpleProp Name="sweepValue" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="tableLabel" Value="%X %Y" Type="stringValue" />
+                                <SimpleProp Name="tooltip" Value="" Type="stringValue" />
+                                <SimpleProp Name="traceId" Value="rectTrace[22.22.1301]" Type="stringValue" />
+                                <SimpleProp Name="traceattached" Value="1" Type="boolValue" />
+                                <SimpleProp Name="type" Value="reference" Type="stringValue" />
+                                <SimpleProp Name="vaxMeasurementType" Value="vaxUnknownMeasurementType" Type="stringValue" />
+                                <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.marker.snapInterceptDataValue" Value="999.829764049mV" Type="stringValue" />
+                                <SimpleProp Name="viva.refPointMarker.circDefaultLabel" Value="%F (%Z)" Type="stringValue" />
+                                <SimpleProp Name="viva.refPointMarker.defaultLabel" Value="%X %Y" Type="stringValue" />
+                                <SimpleProp Name="viva.refPointMarker.drawCrossHairs" Value="Dynamic" Type="drawCrossHairModeValue" />
+                                <SimpleProp Name="viva.refPointMarker.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                <SimpleProp Name="viva.refPointMarker.foreground" Value="#d9e6ff" Type="colorValue" />
+                                <SimpleProp Name="viva.refPointMarker.notation" Value="Suffix" Type="outputFormValue" />
+                                <SimpleProp Name="viva.refPointMarker.showLabel" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.refPointMarker.sigDigitsMode" Value="Auto" Type="markerSigDigitsModeValue" />
+                                <SimpleProp Name="viva.refPointMarker.significantDigits" Value="4" Type="intValue" />
+                                <SimpleProp Name="viva.refPointMarker.snapPoint" Value="Data Point" Type="markerSnapPointValue" />
+                                <SimpleProp Name="viva.refPointMarker.snapPointDataValue" Value="1.57224074451ns" Type="stringValue" />
+                                <SimpleProp Name="xlocation" Value="1.57224074451326e-09" Type="doubleValue" />
+                                <SimpleProp Name="ylocation" Value="0.999829764049125" Type="doubleValue" />
+                                <SimpleProp Name="dataPosition_x" Value="1.57224074451E-09" Type="doubleValue" />
+                                <SimpleProp Name="dataPosition_y" Value="0.999829764049" Type="doubleValue" />
+                                <SimpleProp Name="refPointKind" Value="MiscRefPointMarker" Type="stringValue" />
+                                <SimpleProp Name="labelOffset_x" Value="0.000" Type="doubleValue" />
+                                <SimpleProp Name="labelOffset_y" Value="0.000" Type="doubleValue" />
+                            </Object>
+                        </ObjectProp>
+                    </IndexedProp>
+                    <IndexedProp Name="markerList">
+                        <ObjectProp>
+                            <Object Class="wsMultiDeltaMarker">
+                                <SimpleProp Name="savedObjectId" Value="multiDeltaMarker[22.22.10]" Type="stringValue" />
+                                <SimpleProp Name="depunit" Value="" Type="stringValue" />
+                                <SimpleProp Name="diffVertMarkersVisible" Value="1" Type="boolValue" />
+                                <SimpleProp Name="expression" Value="" Type="stringValue" />
+                                <SimpleProp Name="indepunit" Value="" Type="stringValue" />
+                                <SimpleProp Name="labelName" Value="dM10" Type="stringValue" />
+                                <SimpleProp Name="markerGroupId" Value="" Type="stringValue" />
+                                <SimpleProp Name="markerPositionMode" Value="byXMode" Type="markerPositionModeValue" />
+                                <SimpleProp Name="sweepIndex" Value="-1" Type="intValue" />
+                                <SimpleProp Name="sweepValue" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="tableLabel" Value="" Type="stringValue" />
+                                <SimpleProp Name="tooltip" Value="" Type="stringValue" />
+                                <SimpleProp Name="traceId" Value="" Type="stringValue" />
+                                <SimpleProp Name="traceattached" Value="1" Type="boolValue" />
+                                <SimpleProp Name="type" Value="multiDelta" Type="stringValue" />
+                                <SimpleProp Name="vaxMeasurementType" Value="vaxUnknownMeasurementType" Type="stringValue" />
+                                <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.marker.snapInterceptDataValue" Value="0.0" Type="stringValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.defaultLabel" Value="[dx:%W] [dy:%H] [s:%S]" Type="stringValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.deltaMeasure" Value="X Only" Type="deltaMeasureModeValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.foreground" Value="#000000" Type="colorValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.notation" Value="Suffix" Type="outputFormValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.showChildLabels" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.sigDigitsMode" Value="Auto" Type="markerSigDigitsModeValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.significantDigits" Value="4" Type="intValue" />
+                                <SimpleProp Name="xlocation" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="ylocation" Value="0" Type="doubleValue" />
+                                <IndexedProp Name="refPointList">
+                                    <SimpleProp Value="refPointMarker[22.22.11]" Type="stringValue" />
+                                </IndexedProp>
+                                <IndexedProp Name="refPointDescription">
+                                    <SimpleProp Name="refPointMarker[22.22.11]" Value="Midpoint" Type="stringValue" />
+                                </IndexedProp>
+                                <IndexedProp Name="refPointOffset" />
+                                <IndexedProp Name="labelOffsets" />
+                            </Object>
+                        </ObjectProp>
+                        <ObjectProp>
+                            <Object Class="wsMultiDeltaMarker">
+                                <SimpleProp Name="savedObjectId" Value="multiDeltaMarker[22.22.11]" Type="stringValue" />
+                                <SimpleProp Name="depunit" Value="" Type="stringValue" />
+                                <SimpleProp Name="diffVertMarkersVisible" Value="1" Type="boolValue" />
+                                <SimpleProp Name="expression" Value="" Type="stringValue" />
+                                <SimpleProp Name="indepunit" Value="" Type="stringValue" />
+                                <SimpleProp Name="labelName" Value="dM11" Type="stringValue" />
+                                <SimpleProp Name="markerGroupId" Value="" Type="stringValue" />
+                                <SimpleProp Name="markerPositionMode" Value="byXMode" Type="markerPositionModeValue" />
+                                <SimpleProp Name="sweepIndex" Value="-1" Type="intValue" />
+                                <SimpleProp Name="sweepValue" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="tableLabel" Value="" Type="stringValue" />
+                                <SimpleProp Name="tooltip" Value="" Type="stringValue" />
+                                <SimpleProp Name="traceId" Value="" Type="stringValue" />
+                                <SimpleProp Name="traceattached" Value="1" Type="boolValue" />
+                                <SimpleProp Name="type" Value="multiDelta" Type="stringValue" />
+                                <SimpleProp Name="vaxMeasurementType" Value="vaxUnknownMeasurementType" Type="stringValue" />
+                                <SimpleProp Name="visible" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.marker.snapInterceptDataValue" Value="0.0" Type="stringValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.defaultLabel" Value="[dx:%W] [dy:%H] [s:%S]" Type="stringValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.deltaMeasure" Value="X Only" Type="deltaMeasureModeValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.font" Value="Default,10,-1,5,50,0,0,0,0,0" Type="fontValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.foreground" Value="#000000" Type="colorValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.notation" Value="Suffix" Type="outputFormValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.showChildLabels" Value="1" Type="boolValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.sigDigitsMode" Value="Auto" Type="markerSigDigitsModeValue" />
+                                <SimpleProp Name="viva.multiDeltaMarker.significantDigits" Value="4" Type="intValue" />
+                                <SimpleProp Name="xlocation" Value="0" Type="doubleValue" />
+                                <SimpleProp Name="ylocation" Value="0" Type="doubleValue" />
+                                <IndexedProp Name="refPointList">
+                                    <SimpleProp Value="refPointMarker[22.22.11]" Type="stringValue" />
+                                    <SimpleProp Value="refPointMarker[22.22.12]" Type="stringValue" />
+                                </IndexedProp>
+                                <IndexedProp Name="refPointDescription">
+                                    <SimpleProp Name="refPointMarker[22.22.11]" Value="Midpoint" Type="stringValue" />
+                                    <SimpleProp Name="refPointMarker[22.22.12]" Value="Midpoint" Type="stringValue" />
+                                </IndexedProp>
+                                <IndexedProp Name="refPointOffset">
+                                    <ObjectProp Name="refPointMarker[22.22.11]$refPointMarker[22.22.12]">
+                                        <Object Class="QPointF">
+                                            <SimpleProp Name="x" Value="4.569000E+1" Type="doublevalue" />
+                                            <SimpleProp Name="y" Value="6.945000E+1" Type="doublevalue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                                <IndexedProp Name="labelOffsets">
+                                    <ObjectProp Name="Offset">
+                                        <Object Class="offsetData">
+                                            <SimpleProp Name="vx" Value="0.000000E+0" Type="doublevalue" />
+                                            <SimpleProp Name="vy" Value="1.600000E+1" Type="doublevalue" />
+                                            <SimpleProp Name="vfixed" Value="1" Type="boolValue" />
+                                            <SimpleProp Name="hx" Value="0.000000E+0" Type="doublevalue" />
+                                            <SimpleProp Name="hy" Value="1.600000E+1" Type="doublevalue" />
+                                            <SimpleProp Name="hfixed" Value="1" Type="boolValue" />
+                                        </Object>
+                                    </ObjectProp>
+                                </IndexedProp>
+                            </Object>
+                        </ObjectProp>
+                    </IndexedProp>
+                    <IndexedProp Name="bookmarkGroupList">
+                        <ObjectProp>
+                            <Object Class="wsBookmarkGroup">
+                                <SimpleProp Name="savedObjectId" Value="bookmarkGroup[22.22.22]" Type="stringValue" />
+                                <SimpleProp Name="clientId" Value="" Type="stringValue" />
+                                <SimpleProp Name="clientName" Value="" Type="stringValue" />
+                                <SimpleProp Name="clientText" Value="" Type="stringValue" />
+                                <SimpleProp Name="creationDate" Value="Mon Nov 17 23:45:11 2025" Type="stringValue" />
+                                <SimpleProp Name="description" Value="" Type="stringValue" />
+                                <SimpleProp Name="groupName" Value="default" Type="stringValue" />
+                                <SimpleProp Name="parentId" Value="" Type="stringValue" />
+                                <SimpleProp Name="visible" Value="0" Type="boolValue" />
+                                <SimpleProp Name="viva.bookmarkGroup.defaultLabel" Value="Bookmark Group X" Type="stringValue" />
+                                <SimpleProp Name="viva.bookmarkGroup.traceId" Value="" Type="stringValue" />
+                                <SimpleProp Name="viva.bookmarkGroup.visibilityMode" Value="OnWhenSelected" Type="specMarkerVisibilityModeValue" />
+                                <SimpleProp Name="defaultBookmarkGroup" Value="true" Type="boolValue" />
+                            </Object>
+                        </ObjectProp>
+                    </IndexedProp>
+                </Object>
+            </ObjectProp>
+        </IndexedProp>
+    </Object>
+</topLevel>
