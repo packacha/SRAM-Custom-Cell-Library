@@ -14,7 +14,7 @@ Post-layout, extracted (Cadence Quantus) and simulated:
 |---|---|
 | Capacity | 512 bits = 32 words × 16 bits, in 4 banks of 8 × 16 |
 | Area | **1,472.0 µm²** |
-| Max clock frequency | **1.93 GHz** |
+| Max clock frequency | **390 MHz** |
 | Read delay / write delay | 2.57 ns / 2.01 ns |
 | Read energy / write energy | 162.25 fJ / 191.25 fJ |
 | Leakage power | 1.2325 µW |
@@ -70,11 +70,9 @@ Layout templates used to build the cells are in `cellTmpl*/`.
 
 Cadence Virtuoso (schematic and layout) → Pegasus (DRC/LVS) → Quantus (parasitic extraction) → post-layout simulation driven by hand-written `.vec` stimulus files, with sweeps over transistor sizing. Process: gpdk045.
 
-## My contribution
+## Team
 
-<!-- TODO: fill in, e.g. which cells you drew, whether you did top-level assembly, timing characterization, etc. -->
-- **Parker Chang:** …
-- **Saroj Gupta:** …
+Designed jointly by Parker Chang and Saroj Gupta. We worked closely on every stage: cell schematics and layout, array assembly, DRC/LVS, and post-layout characterization, with roughly equal contribution.
 
 ## Opening the library
 
